@@ -1,0 +1,108 @@
+@media only screen and (max-width: 768px){
+    .flex-text{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 40px;
+    }
+    .long-text{
+        width: 500px;
+        height: 220px;
+    }
+    .div-cards{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .card{
+        width: 300px;
+    }
+    .qoshish{
+        position: absolute;
+        top: 920px;
+    }
+    .qoshish-second{
+        position: absolute;
+        top: 1245px;
+    }
+    .qoshish-third{
+        position: absolute;
+        top: 1245px;
+    }
+    .founder{
+        font-size: 12px;
+    }
+    .oval{
+        width: 90px;
+    }
+    .list-link{
+        font-size: 14px;
+    }
+    .title-some{
+        font-size: 30px;
+    }
+    .text-images{
+        width: 100px;
+    }
+    .ready{
+        font-size: 30px;
+    }
+    .contact-us-btn{
+        width: 140px;
+    }
+    .footer-images{
+        width: 100px;
+    }
+    .card-third{
+        margin-top: 50px;
+        width: 300px;
+    }
+}
+@media only screen and (max-width: 375px){
+    .list{
+        display: block;
+        display: none;
+    }
+    .burger{
+        display: block;
+    }
+    .about-img{
+        width: 100px;
+    }
+    .long-text{
+        font-size: 14px;
+        width: 300px;
+        height: 200px;
+    }
+    .myteam{
+        width: 110px;
+    }
+    nav{
+        padding-top: 40px;
+    }
+    h1{
+        font-size: 30px;
+    }
+    .qoshish{
+        position: absolute;
+        top: 870px;
+    }
+    .qoshish-second{
+        position: absolute;
+        top: 1200px;
+    }
+    .qoshish-third{
+        position: absolute;
+        top: 1470px;
+    }
+    .div-cards{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 60px;
+    }
+}

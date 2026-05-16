@@ -1,0 +1,18 @@
+.section-middle{
+    background-color: var(--card);
+}
+.title-some{
+    color: white;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+}
+.for-padding{
+    padding: 110px 0px;
+}
+.list-middle{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 60px;
+}
